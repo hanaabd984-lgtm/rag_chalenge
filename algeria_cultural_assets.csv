@@ -1,0 +1,394 @@
+﻿wilaya;id;monument;raw_type;municipality;raw_coords;lat;lon;category
+Adrar;01-001;Kasbah of Melouka;Historic;Ouled Ahmed Timmi;;;;Historic (unspecified)
+Adrar;01-002;Oasis Rouge Hotel;Contemporary;Timimoun;;;;Modern / contemporary
+Adrar;01-003;Adrar El Kadim Hospital;Contemporary;Adrar;;;;Modern / contemporary
+Adrar;01-004;Touat-Gourara-Tidikelt cultural park;Nature reserve;;;;;Nature / parks
+Adrar;01-005;Ksar of Tamentit;Historic;Tamentit;;;;Historic (unspecified)
+Adrar;01-006;Independence square;Historic;Timimoun;;;;Historic (unspecified)
+Adrar;01-007;Martyrs square;Historic;Adrar;"27°51′47″N 0°16′56″W ﻿ / ﻿ 27.863057°N 0.282211°W ﻿ / 27.863057; -0.282211";27,863057;-0,282211;Historic (unspecified)
+Aïn Defla;44-001;Sidi Ahmed Ben Youcef mosque;religious;Miliana;;;;Islamic / religious
+Aïn Témouchent;46-001;Numidian Kingdom of Syphax ( Siga );Site/Capital/Ant.;Oulhaça El Gheraba;"35°15′59″N 1°27′00″W ﻿ / ﻿ 35.266295°N 1.449895°W ﻿ / 35.266295; -1.449895";35,266295;-1,449895;Antiquity
+Aïn Témouchent;46-002;Royal Mausoleum of Syphax;Site/Mausoleum.;Beni Saf;"35°15′47″N 1°25′52″W ﻿ / ﻿ 35.26318°N 1.43098°W ﻿ / 35.26318; -1.43098";35,26318;-1,43098;Other
+Algiers;16-001;Dolmens Bologhine Ibnou Ziri;Funerary/Prehistoric;Bologhine;;;;Prehistory
+Algiers;16-002;Roman inscription carved in a stone in the façade of a building on the corner of rue Bab Azzoun and rue Caftan;Epigraph/Antiquity;Casbah;;;;Objects and artworks
+Algiers;16-003;Vestiges of fortifications known as Bastion XI;Fortification/Medieval;Casbah;;;;Medieval
+Algiers;16-004;Ketchaoua Mosque;Islamic;Algiers;"36°47′06″N 3°03′39″E ﻿ / ﻿ 36.785023°N 3.060830°E ﻿ / 36.785023; 3.060830";36,785023;3,06083;Islamic / religious
+Algiers;16-005;Ali Bitchin Mosque;Islamic;Casbah;"36°47′13″N 3°03′43″E ﻿ / ﻿ 36.787034°N 3.061911°E ﻿ / 36.787034; 3.061911";36,787034;3,061911;Islamic / religious
+Algiers;16-006;Djamâa El Kebir;religious/Islamic;Casbah;"36°47′07″N 3°03′51″E ﻿ / ﻿ 36.785311°N 3.064212°E ﻿ / 36.785311; 3.064212";36,785311;3,064212;Islamic / religious
+Algiers;16-007;Mosque Abderrahmane El-Tâalbi;Islamic;Casbah;"36°47′17″N 3°03′35″E ﻿ / ﻿ 36.787923°N 3.059663°E ﻿ / 36.787923; 3.059663";36,787923;3,059663;Islamic / religious
+Algiers;16-008;Mosque Sidi Ramdane (Djamaâ Sidi Ramdane);Islamic;Casbah;"36°47′11″N 3°03′31″E ﻿ / ﻿ 36.78644°N 3.05857°E ﻿ / 36.78644; 3.05857";36,78644;3,05857;Islamic / religious
+Algiers;16-009;Casbah of Algiers (World Heritage Site);living city center/Medieval;Casbah;"36°47′03″N 3°03′32″E ﻿ / ﻿ 36.7842°N 3.0588°E ﻿ / 36.7842; 3.0588";36,7842;3,0588;Ksour and living cities
+Algiers;16-010;Djamâa Safir (Safir Mosque);Islamic;Casbah - Oued Koriche;"36°43′56″N 3°05′15″E ﻿ / ﻿ 36.73225°N 3.08746°E ﻿ / 36.73225; 3.08746";36,73225;3,08746;Islamic / religious
+Algiers;16-011;Mosque Mohamed Cherif;Islamic;Casbah - Oued Koriche;"36°47′02″N 3°03′29″E ﻿ / ﻿ 36.7838°N 3.058°E ﻿ / 36.7838; 3.058";36,7838;3,058;Islamic / religious
+Algiers;16-012;"Marabout of the ""Jardin Marengo"", known as Tomb of the Queen";funerary/Islam;Casbah - Oued Koriche;;;;Islamic / religious
+Algiers;16-013;Hassen Pacha marabout with cupola, known as Ben Ali, on street of the same name;Funerary/Islamic;Casbah - Oued Koriche;;;;Islamic / religious
+Algiers;16-014;Dar Hassen Pacha;Abode/Modern;Casbah - Oued Koriche;;;;Modern / contemporary
+Algiers;16-015;Group of Moorish houses (Bastion 23) ex. rue du 14 juin;Abodes/Modern;Casbah - Oued Koriche;;;;Modern / contemporary
+Algiers;16-016;Dar Es Souf (formerly court of assises);Abode/Modern;Casbah - Oued Koriche;;;;Modern / contemporary
+Algiers;16-017;Dar Kkhaznadji (former Archbishopric);Abode/Modern;Casbah - Oued Koriche;;;;Modern / contemporary
+Algiers;16-018;Dar Mustapha Pacha (formerly the Bibliothèque Nationale) Abode/Modern Casbah (Oued Koriche Casbah) (Fortress);Fortress/Modern;Casbah - Oued Koriche;"36°47′08″N 3°03′39″E ﻿ / ﻿ 36.785657°N 3.060757°E ﻿ / 36.785657; 3.060757";36,785657;3,060757;Modern / contemporary
+Algiers;16-019;Djamaa el Djedid;Islamic;Casbah - Oued Koriche;"36°47′06″N 3°03′47″E ﻿ / ﻿ 36.784935°N 3.063007°E ﻿ / 36.784935; 3.063007";36,784935;3,063007;Islamic / religious
+Algiers;16-020;Vestiges of the wall of the Medina of Algiers, including the front (Bab Azzoun) and northwest (Bab El Oued);Fortification element/Medieval;Casbah - Oued Koriche;;;;Medieval
+Algiers;16-021;Turkish gate of the Arsenal;Access/Medieval;Casbah - Oued Koriche;;;;Medieval
+Algiers;16-022;Penon gate;Access/Medieval;Casbah - Oued Koriche;;;;Medieval
+Algiers;16-023;Wine stalls fountain;waterwork/Medieval;Oued Koriche;;;;Medieval
+Algiers;16-024;Fountain of the Admiralty;Artwork/Modern;Casbah - Oued Koriche;;;;Modern / contemporary
+Algiers;16-025;Altar bible in the Protestant church in rue Chartes;religious/Medieval;Casbah - Oued Koriche;;;;Objects and artworks
+Algiers;16-026;Religious objects in the synagogues of impasse Boutin N°2 and rue Médée;religious/Medieval;Casbah - Oued Koriche;;;;Objects and artworks
+Algiers;16-027;Law scroll and silver religious objects of the synagogue in place Randon on the 2nd and 3rd floors of the consistory building, 1 rue Volland;religious objects/medieval;Casbah - Oued Koriche;;;;Objects and artworks
+Algiers;16-028;Parchments known as séraphines and ornaments of the synagogue in rue Scipion Manus;Religious/Medieval;Casbah - Oued Koriche;;;;Objects and artworks
+Algiers;16-029;Jardin Marengo;Nature Park;Casbah - Oued Koriche;;;;Nature / parks
+Algiers;16-030;federal forest known as the Bois de Boulogne;Nature Park;Birmandreis;;;;Nature / parks
+Algiers;16-031;Belvedere on the crest road;Nature Park;Birmandreis;;;;Nature / parks
+Algiers;16-032;Woods around the Fort l'empereur;Nature Park;El Biar;;;;Nature / parks
+Algiers;16-033;Citadel of the Fort l'empereur;Fortification/Modern;El Biar;;;;Modern / contemporary
+Algiers;16-034;North section of the saint Raphaël cliff including parcels or partial parcels 12225, 1296, 1300, 1309, 1313 and 1315 in El Biar;Nature Park;El Biar;;;;Nature / parks
+Algiers;16-035;Northwest end of the Sidi-Ferruch peninsula containing Roman ruins;Ruins/Roman;Sidi-Fredj;;;;Antiquity
+Algiers;16-036;"""second weber"" villa and the pine forest surrounding it on the spur of the saint Raphaël cliff";Abode et SN/Mod;El Biar;;;;Modern / contemporary
+Algiers;16-037;Bordj Polignac;Fortification/Modern;Bouzaréah;;;;Modern / contemporary
+Algiers;16-038;Setting of the Bordj Polignac;Nature Park;Bouzaréah;;;;Nature / parks
+Algiers;16-039;Mosque and marabouts called de Sidi Madjouba;funerary/religious/Islamic;Bouzaréah;;;;Islamic / religious
+Algiers;16-040;Cemetery of sidi Madjouba;funerary/Islamic;Bouzaréah;;;;Islamic / religious
+Algiers;16-041;Tombs/megaliths on the plateau of Beni Messous;funerary/prehistoric;Beni Messous;;;;Prehistory
+Algiers;16-042;Villa Hussein-Dey;Abode/Modern;Hussein Dey (commune);;;;Modern / contemporary
+Algiers;16-043;Site of the Villa Louvet;Nature Park;Hussein-Dey;;;;Nature / parks
+Algiers;16-044;Villa des Arcades;Abode/Modern;El Madania;;;;Modern / contemporary
+Algiers;16-045;site of the Villa des Arcades;Nature Park;El Madania;;;;Nature / parks
+Algiers;16-046;Arab Fountains and marabout, or Hamma, place called les Platanes in the jardin d'Essai;Waterworks/Funeray/Modern;Sidi M'Hamed;;;;Modern / contemporary
+Algiers;16-047;Villa Abdelatif;Abode/Modern;Sidi M'Hamed;;;;Modern / contemporary
+Algiers;16-048;Villa Mahieddine;Abode/Modern;Sidi M'Hamed;;;;Modern / contemporary
+Algiers;16-049;Public square;Nature Park;Bouzaréah;;;;Nature / parks
+Algiers;16-050;Villa Mahieddine;Nature Park;Sidi M'Hamed;;;;Nature / parks
+Algiers;16-051;Botanical Garden Hamma;Nature Park;Alger - Annassers;"36°44′53″N 3°04′34″E ﻿ / ﻿ 36.748°N 3.076°E ﻿ / 36.748; 3.076";36,748;3,076;Nature / parks
+Algiers;16-052;Parc de la liberté;Nature Park;Sidi M'Hamed;;;;Nature / parks
+Algiers;16-053;Prison of Barbarossa;penitenciary/Modern;Casbah - Oued Koriche;;;;Modern / contemporary
+Algiers;16-054;Mosaic of the mosque of Tadfina in Tlemcen, held in the Musée National des Antiquités.;Mosaic;Alger;;;;Objects and artworks
+Algiers;16-055;Lighthouse on Cape Caxine;Signal/Maritime/Modern;Sidi M'Hamed;;;;Modern / contemporary
+Algiers;16-056;Turkish Fort of Bordj El Kiffane;Fortification/Medieval;Bordj El Bahri;;;;Medieval
+Algiers;16-057;Forêt de Baïnem .;;Baïnem;;;;Nature / parks
+Algiers;16-058;Forêt de Sidi Fredj .;;Sidi Fredj;;;;Nature / parks
+Algiers;16-059;Djamaâ el Djazaïr .;religious/Islamic;Mohammedia, Algiers;"36°44′06″N 3°08′36″E ﻿ / ﻿ 36.7348678°N 3.1434649°E ﻿ / 36.7348678; 3.1434649";36,7348678;3,1434649;Islamic / religious
+Algiers;16-060;Mosquée El Oumma .;Religious/Islamic;Bologhine;"36°48′24″N 3°02′30″E ﻿ / ﻿ 36.8065617°N 3.0416723°E ﻿ / 36.8065617; 3.0416723";36,8065617;3,0416723;Islamic / religious
+Algiers;16-061;Algiers Central Post Office .;Religious/Islamic;algiers;"36°46′21″N 3°03′33″E ﻿ / ﻿ 36.772462°N 3.059263°E ﻿ / 36.772462; 3.059263";36,772462;3,059263;Islamic / religious
+Annaba;23-001;Cistern of Hippone ( Hippo Regius );waterwork/antiquity;Annaba;;;;Antiquity
+Annaba;23-002;Ruins of Hippone;ruins/antiquity;Annaba;"36°52′58″N 7°45′03″E ﻿ / ﻿ 36.88276°N 7.75091°E ﻿ / 36.88276; 7.75091";36,88276;7,75091;Antiquity
+Annaba;23-003;Citadel, Fort of the Victims and the Remains of the Rampart of the City of Annaba;fortification;Annaba;;;;Fortifications and structures
+Batna;05-001;Gorges of Tilatou;Nature Park;Tilatou;;;;Nature / parks
+Batna;05-002;Village of Bouzina;Nature Park;Bouzina;"35°16′52″N 6°07′01″E ﻿ / ﻿ 35.281023334165454°N 6.1170753836631775°E ﻿ / 35.281023334165454; 6.1170753836631775";35,281023334165454;6,1170753836631775;Nature / parks
+Batna;05-003;Village of Tagoust;Nature Park;Menaa;"35°13′37″N 6°02′31″E ﻿ / ﻿ 35.22688797084407°N 6.041903793811798°E ﻿ / 35.22688797084407; 6.041903793811798";35,22688797084407;6,041903793811798;Nature / parks
+Batna;05-004;Village of Amentane;Nature Park;Tigherghar;"35°07′02″N 5°56′19″E ﻿ / ﻿ 35.117231953755116°N 5.9386709332466125°E ﻿ / 35.117231953755116; 5.9386709332466125";35,117231953755116;5,9386709332466125;Nature / parks
+Batna;05-005;Village of Tighanimine;Nature Park;Tighanimine;;;;Nature / parks
+Batna;05-006;Canyon of Ghoufi;Nature Park;T'Kout , Ghassira;"35°02′57″N 6°10′02″E ﻿ / ﻿ 35.049153°N 6.16725°E ﻿ / 35.049153; 6.16725";35,049153;6,16725;Nature / parks
+Batna;05-007;Ruins of the ancient municipality of Tobna;Ruins/antiquity;Bitam;"35°20′59″N 5°20′58″E ﻿ / ﻿ 35.3497222°N 5.349444444444444°E ﻿ / 35.3497222; 5.349444444444444";35,3497222;5,349444444444444;Antiquity
+Batna;05-008;Mausoleum of the Numidian kings, known as Medracen;Funerary/antiquity;Boumia;"35°42′26″N 6°26′04″E ﻿ / ﻿ 35.707275°N 6.434523°E ﻿ / 35.707275; 6.434523";35,707275;6,434523;Antiquity
+Batna;05-009;Arc de triomphe of Markouna;Monument/antiquity;Tazoult;"35°29′11″N 6°17′16″E ﻿ / ﻿ 35.48632293678461°N 6.287916004657745°E ﻿ / 35.48632293678461; 6.287916004657745";35,48632293678461;6,287916004657745;Antiquity
+Batna;05-010;Territories and monuments of Lambaesis;Antiquity;Tazoult;"35°29′25″N 6°15′17″E ﻿ / ﻿ 35.49018415553889°N 6.254755854606628°E ﻿ / 35.49018415553889; 6.254755854606628";35,49018415553889;6,254755854606628;Antiquity
+Batna;05-011;Territories and monuments of Thamugadi;Antiquity;Timgad ( WHS );"35°29′05″N 6°28′07″E ﻿ / ﻿ 35.484829°N 6.468716°E ﻿ / 35.484829; 6.468716";35,484829;6,468716;Antiquity
+Batna;05-012;Gorges of Foum Ksentina;Nature Park;Oued Taga;"35°24′08″N 6°24′03″E ﻿ / ﻿ 35.402134°N 6.400845°E ﻿ / 35.402134; 6.400845";35,402134;6,400845;Nature / parks
+Batna;05-013;Territories and monuments of the Diana Veteranorum (Zana) of antiquity;Ancient sites and monuments;Zanet El Beida;"35°46′46″N 6°04′31″E ﻿ / ﻿ 35.779444°N 6.075278°E ﻿ / 35.779444; 6.075278";35,779444;6,075278;Antiquity
+Batna;05-014;Igelfen Granary;antiquity;Tigherghar;;;;Antiquity
+Batna;05-015;Village of Menâa;Nature Park;Menâa;"35°10′25″N 6°00′29″E ﻿ / ﻿ 35.173558377179994°N 6.008000671863556°E ﻿ / 35.173558377179994; 6.008000671863556";35,173558377179994;6,008000671863556;Nature / parks
+Batna;05-016;Granary of Baloul;monuments of antiquity;Tigherghar;;;;Antiquity
+El Bayadh;32-001;Merdoufa;cave/prehistoric;Ghassoul;;;;Prehistory
+Béjaïa;06-001;Ruins of the fortified walls of the Fouka Gate;Ruins/Medieval;Béjaïa;"36°45′18″N 5°04′53″E ﻿ / ﻿ 36.755001°N 5.081284°E ﻿ / 36.755001; 5.081284";36,755001;5,081284;Antiquity
+Béjaïa;06-002;Fort Moussa known as Fort Barral;Fortification/Medieval;Béjaïa;"36°45′18″N 5°05′02″E ﻿ / ﻿ 36.755035°N 5.083829°E ﻿ / 36.755035; 5.083829";36,755035;5,083829;Medieval
+Béjaïa;06-003;Casbah de Béjaïa;Fortification/Medieval;Béjaïa;"36°45′05″N 5°05′02″E ﻿ / ﻿ 36.751485°N 5.083808°E ﻿ / 36.751485; 5.083808";36,751485;5,083808;Medieval
+Béjaïa;06-004;Porte Sarrasine or sea gate;Access/Medieval;Béjaïa;"36°45′12″N 5°05′15″E ﻿ / ﻿ 36.753331°N 5.087426°E ﻿ / 36.753331; 5.087426";36,753331;5,087426;Medieval
+Béjaïa;06-005;Corniche;Nature Park;Tichy;;;;Nature / parks
+Béjaïa;06-006;Corniche;Nature Park;Aokas;;;;Nature / parks
+Béjaïa;06-007;Corniche;Nature Park;Souk El Ténine;;;;Nature / parks
+Béjaïa;06-008;Site of Tiklat;Archaeology site/Antiquity;El Kseur;"36°39′21″N 4°50′18″E ﻿ / ﻿ 36.655789°N 4.838461°E ﻿ / 36.655789; 4.838461";36,655789;4,838461;Antiquity
+Béjaïa;06-009;Roman cippus;funerary stone/Antiquity;Béjaïa;"36°45′13″N 5°05′11″E ﻿ / ﻿ 36.753746°N 5.086332°E ﻿ / 36.753746; 5.086332";36,753746;5,086332;Antiquity
+Béjaïa;06-010;Mihrab of the Ibn Tumart mosque;Religious/Islamic;Oued Ghir;"36°42′49″N 5°01′14″E ﻿ / ﻿ 36.713603°N 5.020559°E ﻿ / 36.713603; 5.020559";36,713603;5,020559;Islamic / religious
+Béjaïa;06-011;Citadel of the Zayyanid dynasty known as Lassouar;Fortification/Medieval;El Kseur;;;;Medieval
+Béjaïa;06-012;Roman cisterns;Antiquity;Béjaïa;"36°45′25″N 5°05′01″E ﻿ / ﻿ 36.757019°N 5.083521°E ﻿ / 36.757019; 5.083521";36,757019;5,083521;Antiquity
+Béjaïa;06-013;Corniche;Nature Park;Béjaïa;"36°46′29″N 5°06′20″E ﻿ / ﻿ 36.77474°N 5.10551°E ﻿ / 36.77474; 5.10551";36,77474;5,10551;Nature / parks
+Biskra;07-001;ruins of thermal baths;ruins/antiquity;Biskra;;;;Antiquity
+Biskra;07-002;Gemellae;ruins/antiquity;M'Lili;;;;Antiquity
+Biskra;07-003;Wooden door of the mosque;Architectural element;Sidi Okba;"34°45′19″N 5°54′24″E ﻿ / ﻿ 34.755274291122575°N 5.906719118356705°E ﻿ / 34.755274291122575; 5.906719118356705";34,755274291122575;5,906719118356705;Islamic / religious
+Biskra;07-004;Gorges and village of Djemina;Nature Park;M'Chouneche;;;;Nature / parks
+Biskra;07-005;Village of Kebach;Nature Park;M'Chouneche;;;;Nature / parks
+Biskra;07-006;Gorges of Khenguet Sidi-Nadji;Nature Park;Khenguet Sidi Nadji;;;;Nature / parks
+Biskra;07-007;Islamic village Khenguet Sidi-Nadji, cave carvings around Ain-Naga;prehistoric artwork;Aïn Naga;;;;Prehistory
+Biskra;07-008;milestone in Seba Mgata;Antiquity/navigation;El Kantara;;;;Antiquity
+Biskra;07-009;Inscription built into the gate of the caravanserail;Antiquity;El Outaya;;;;Objects and artworks
+Biskra;07-010;Ruins of the amphitheatre;Ruins/Antiquity;El Outaya;;;;Antiquity
+Biskra;07-011;Roman bridge;Antiquity;El Kantara;"35°14′01″N 5°42′06″E ﻿ / ﻿ 35.23355937561478°N 5.701556950807571°E ﻿ / 35.23355937561478; 5.701556950807571";35,23355937561478;5,701556950807571;Antiquity
+Biskra;07-012;Lapidary collection in the municipal museum;Artwork/antiquity;El Kantara;"35°13′17″N 5°42′04″E ﻿ / ﻿ 35.22147814335812°N 5.701109021902084°E ﻿ / 35.22147814335812; 5.701109021902084";35,22147814335812;5,701109021902084;Objects and artworks
+Biskra;07-013;Gorges of El Kantara;Nature Park;El Kantara;"35°13′54″N 5°42′08″E ﻿ / ﻿ 35.231598543453316°N 5.70216178894043°E ﻿ / 35.231598543453316; 5.70216178894043";35,231598543453316;5,70216178894043;Nature / parks
+Biskra;07-014;Mosque of Sidi Khaled;Religious/Islam;Sidi Khaled;"34°23′10″N 5°00′39″E ﻿ / ﻿ 34.386126°N 5.010815°E ﻿ / 34.386126; 5.010815";34,386126;5,010815;Islamic / religious
+Biskra;07-015;Zaouia tidjania;;;;;;Islamic / religious
+Biskra;07-016;Gorge of Sidi Masmoudi;Nature Park;M'Chouneche;;;;Nature / parks
+Béchar;08-001;Ksar de Kenadsa;Living history;Kénadsa;;;;Ksour and living cities
+Béchar;08-002;Ksar of Taghit;Living history;Taghit;;;;Ksour and living cities
+Béchar;08-003;Ksar of Beni Abbes;living history;Béni Abbès;;;;Ksour and living cities
+Béchar;08-004;Necropolis (tumulus);;;;;;Prehistory
+Blida;09-001;Chemin Abel de Chréa;nature park;Blida;;;;Nature / parks
+Bordj Bou Arréridj;34-001;Ruins of the ancient city of Tihamamine;ruins/Antiquity;El Hamadia;;;;Antiquity
+Bouira;10-001;Forest of Azrou , Taouialt and Tikjda cantons;nature park;Bechloul;;;;Nature / parks
+Bouira;10-002;Inscription and ancient fragments deposited in Sour El-Ghozlane on the esplanade;Antiquity/epigraph;Sour El-Ghozlane;;;;Objects and artworks
+Boumerdès;35-001;Zemmouri El Bahri;fortification/medieval;Zemmouri , Zemmouri El Bahri;"36°48′03″N 3°33′55″E ﻿ / ﻿ 36.8007395°N 3.5652261°E ﻿ / 36.8007395; 3.5652261";36,8007395;3,5652261;Medieval
+Boumerdès;35-002;Ferme Gautier;Torture center;Souk El Had , Titouna;"36°42′27″N 3°35′34″E ﻿ / ﻿ 36.7076255°N 3.5928705°E ﻿ / 36.7076255; 3.5928705";36,7076255;3,5928705;Other
+Chlef;02-001;Mosaic of a labyrinth , moved from St. Reparatus to Algiers Cathedral;artwork/antiquity;Chlef;;;;Objects and artworks
+Chlef;02-002;Roman ruins of the Kalâa des ouled Abdallah;ruins/antiquity;Ténès;;;;Antiquity
+Chlef;02-003;Mosque of old Ténes;Islamic;Ténès;;;;Islamic / religious
+Constantine;25-001;Dolmens of Salluste near the ancient gardens of Constantine (Constantine);funerary/prehistoric;Constantine;;;;Prehistory
+Constantine;25-002;Roman aqueduct;waterwork/antiquity;Constantine;"36°21′01″N 6°37′03″E ﻿ / ﻿ 36.35025913186484°N 6.617521941661835°E ﻿ / 36.35025913186484; 6.617521941661835";36,35025913186484;6,617521941661835;Antiquity
+Constantine;25-003;Roman bridge;roadwork/antiquity;Constantine;"36°22′08″N 6°37′05″E ﻿ / ﻿ 36.368889°N 6.618°E ﻿ / 36.368889; 6.618";36,368889;6,618;Antiquity
+Constantine;25-004;Tomb of Praecillius;funerary/antiquity;Constantine;;;;Antiquity
+Constantine;25-005;Mosque of Souk El Ghezel (former Cathedral);religious/medieval;Constantine;"36°22′02″N 6°36′42″E ﻿ / ﻿ 36.3672°N 6.6118°E ﻿ / 36.3672; 6.6118";36,3672;6,6118;Medieval
+Constantine;25-006;Mosque of Sidi Lakhdar;Islamic;Constantine;;;;Islamic / religious
+Constantine;25-007;Part of the old madrassa enclosing the tombs of Salah Bey and his family;funerary/modern;Constantine;;;;Islamic / religious
+Constantine;25-008;Ahmed Bey Palace;Abode/Modern;Constantine;"36°22′04″N 6°36′42″E ﻿ / ﻿ 36.367875°N 6.611791°E ﻿ / 36.367875; 6.611791";36,367875;6,611791;Modern / contemporary
+Constantine;25-009;Ancient fragments and inscription in the square;ruins and epigraph;Constantine;;;;Objects and artworks
+Constantine;25-010;Inscription of the martyrs Saint Jacques and Saint Marien;Epigraph/Antiquity;Constantine;;;;Objects and artworks
+Constantine;25-011;Mosaic of Penthesilea discovered at Ouled Agla , held at the Constantine municipal building;artwork/antiquity;Constantine;;;;Objects and artworks
+Constantine;25-012;Objects in the museum of Constantine;collection/antiquity;Constantine;;;;Objects and artworks
+Constantine;25-013;Gorges of Rhummel;nature park;Constantine;;;;Nature / parks
+Constantine;25-014;Dolmens and Cromlechs 35km south of Constantine Ras El Ain Bou Merzoug Ouled Rahmoun;funerary/prehistoric;Ouled Rahmoune;;;;Prehistory
+Constantine;25-015;Old town Constantine;living history;Constantine;;;;Ksour and living cities
+Constantine;25-016;Dolmens and cromlechs in place known as djebel Ksaibi 32 km from Constantine;funerary/prehistoric;Ouled Rahmoune;;;;Prehistory
+Constantine;25-017;Greek-Punic Mausoleum named Soumaâ;Funerary/ antiquity;El Khroub;"36°16′20″N 6°43′31″E ﻿ / ﻿ 36.272100108181164°N 6.725144237279892°E ﻿ / 36.272100108181164; 6.725144237279892";36,272100108181164;6,725144237279892;Antiquity
+Constantine;25-018;Dolmens and cromlechs in place known as Djebel Mazalaa 16 km from El Khroub;funerary/prehistoric;Ouled Rahmoune;;;;Prehistory
+Djelfa;17-001;Hadjra Sidi Boubeker (cave art);Artwork/prehistoric;Aïn El Ibel;;;;Prehistory
+Djelfa;17-002;Kheneg El-Hillal (cave art);Artwork/prehistoric;Ain El Ibel;;;;Prehistory
+Djelfa;17-003;Zeccar (cave art);Artwork/prehistoric;Zeccar;;;;Prehistory
+Djelfa;17-004;Dolmens of the Windmill of Djelfa;funerary/prehistoric;Djelfa;;;;Prehistory
+Djelfa;17-005;Dolmens off the road from Algiers to Laghouat;funerary/prehistory;Djelfa;;;;Prehistory
+Ghardaïa;47-001;Ramparts of Beni Isguen;Fortification/Medieval;Ghardaïa;"32°28′29″N 3°41′40″E ﻿ / ﻿ 32.474792°N 3.694531°E ﻿ / 32.474792; 3.694531";32,474792;3,694531;Medieval
+Ghardaïa;47-002;M'zab Valley;living city center;Ghardaïa;;;;Ksour and living cities
+Ghardaïa;47-003;Ksar of Metlili;living town center;Metlili;;;;Ksour and living cities
+Ghardaïa;47-004;Ksar of El Atteuf;living town center;Ghardaïa;"32°28′32″N 3°44′48″E ﻿ / ﻿ 32.475581°N 3.746558°E ﻿ / 32.475581; 3.746558";32,475581;3,746558;Ksour and living cities
+Ghardaïa;47-005;Ksar of Bounoura;living town center;Ghardaïa;"32°29′00″N 3°42′18″E ﻿ / ﻿ 32.483347°N 3.704881°E ﻿ / 32.483347; 3.704881";32,483347;3,704881;Ksour and living cities
+Ghardaïa;47-006;Ksar of Melika;living town center;Ghardaïa;;;;Ksour and living cities
+Ghardaïa;47-007;Ksar of Ghardaïa;living town center;Ghardaïa;"32°29′20″N 3°40′28″E ﻿ / ﻿ 32.488833°N 3.674528°E ﻿ / 32.488833; 3.674528";32,488833;3,674528;Ksour and living cities
+Ghardaïa;47-008;Ksar of Berriane;living town center;Ghardaïa;"32°50′00″N 3°46′00″E ﻿ / ﻿ 32.833333°N 3.766667°E ﻿ / 32.833333; 3.766667";32,833333;3,766667;Ksour and living cities
+Ghardaïa;47-009;Ksar of El Guerrara;living town center;Ghardaïa;"32°47′25″N 4°29′32″E ﻿ / ﻿ 32.790278°N 4.492222°E ﻿ / 32.790278; 4.492222";32,790278;4,492222;Ksour and living cities
+Guelma;24-001;Grottos of Djebel Taya (near Oued Charef Nature Park);prehistoric;Bou Hamdane;;;;Prehistory
+Guelma;24-002;Roman swimming pool (Hammam Berda);thermal baths/antiquity;Héliopolis;;;;Antiquity
+Guelma;24-003;Ruined theatre and thermal baths;Roman theatre of Calama , built with financing from a priestess of the imperial cult;Guelma;"36°28′02″N 7°25′48″E ﻿ / ﻿ 36.467098°N 7.430077°E ﻿ / 36.467098; 7.430077";36,467098;7,430077;Antiquity
+Guelma;24-004;Ruins of Thibilis;ruins/antiquity;Bellaoua Announa;;;;Antiquity
+Guelma;24-005;Hammam Debagh ( Meskhoutine );thermal baths/antiquity;Hammam Debagh;;;;Antiquity
+Guelma;24-006;Site Khenguet El Hadjar Site;nature/prehistoric;Salaout Announa;;;;Prehistory
+Guelma;24-007;Dolmens of Cheniour;funerary/prehistoric;Ain El Arbi;;;;Prehistory
+Guelma;24-008;Site of Ain Nechma;prehistoric;Ben-Djerrah;;;;Prehistory
+Guelma;24-009;Citadel Bouatfane;fortification/antiquity;Ain El Arbi;;;;Antiquity
+Guelma;24-010;Kef Bouzioune Zatara;antiquity;Bou Hachana;;;;Antiquity
+Guelma;24-011;Zaouia Cheikh El Hafnaoui Bedyar;Islamic;Beni Mezline;;;;Islamic / religious
+Guelma;24-012;Sour Ethakana el Kadiùm;fortification/modern;Guelma;;;;Modern / contemporary
+Guelma;24-013;Dolmens and funerary grottos (necropolis).;;;;;;Prehistory
+Illizi;33-001;Tassili N'Ajjer (World Heritage Site);prehistoric;Djanet;"25°30′00″N 9°00′00″E ﻿ / ﻿ 25.50000°N 9.00000°E ﻿ / 25.50000; 9.00000";25,5;9,0;Prehistory
+Jijel;18-001;Corniche Nature Park;;El Aouana;;;;Nature / parks
+Jijel;18-002;Corniche Nature Park;;Ziama Mansouriah;;;;Nature / parks
+Jijel;18-003;Wonderful caves;Prehistoric/nature park;Ziama Mansouriah;;;;Prehistory
+Khenchela;40-001;Valley of Oued Beni Barbar;nature park;Khenchela;;;;Nature / parks
+Khenchela;40-002;Gorges of the Oued El Arab river;nature park;Khenchela;;;;Nature / parks
+Khenchela;40-003;Grottos of Fringal;nature park;Khenchela;;;;Nature / parks
+Khenchela;40-004;Village of Djellal;nature park;Djellal;;;;Nature / parks
+Khenchela;40-005;Village of Tabardga;nature park;Charchar;;;;Nature / parks
+Khenchela;40-006;Village of Tizigarine;nature park;Bouhmama;;;;Nature / parks
+Khenchela;40-007;Baghai;medieval;Baghai;;;;Medieval
+Khenchela;40-008;Mausoleum Cédia (ksar el Djazia);;;;;;Unspecified
+Laghouat;03-001;Cave drawings;Artwork/prehistoric;El Ghicha;"33°55′04″N 2°04′36″E ﻿ / ﻿ 33.91778°N 2.07666°E ﻿ / 33.91778; 2.07666";33,91778;2,07666;Prehistory
+Laghouat;03-002;Rocher Fromentin;Nature Park;Laghouat;;;;Nature / parks
+Laghouat;03-003;Oued Remailia cave drawings;Artwork/prehistoric;Sidi Makhlouf;;;;Prehistory
+Laghouat;03-004;El Hasbaia;prehistoric site;Laghouat;;;;Prehistory
+Laghouat;03-005;Zaouia Tidjania;Islamic;Aïn Madhi;;;;Islamic / religious
+Laghouat;03-006;Centrale électrique diesel de Laghouat;Modern industry;Laghouat;;;;Modern / contemporary
+Mascara;29-001;Ruins of Aquae Sienses;Ruins/antiquity;Bou Hanifia (El Hammamet);;;;Antiquity
+Mascara;29-002;Mosque at the Douar of El Guetna;religious/Islamic;Hacine;;;;Islamic / religious
+Mascara;29-003;Mosque of Ain Beida;religious/Islamic;Mascara;;;;Islamic / religious
+Mascara;29-004;Djemaâ El-Kebir Mosque;religious/Islamic;Mascara;;;;Islamic / religious
+Mascara;29-005;Ruins of the Zaouia of Sidi Mahieddine;religious/Islamic/ruins;Sidi Kada;;;;Antiquity
+Mascara;29-006;Baths known as Emir Abdel Kader's;thermal baths/modern;Sidi Kada;;;;Antiquity
+Mascara;29-007;Earthen ramparts and battlements;fortification/modern, ruins related to the Emir AbdelKader;Sidi Kada;;;;Antiquity
+Mascara;29-008;Woods of olive trees near the ruins, related to the tradition of the Emir Abdelkader;nature park;Sidi Kada;;;;Nature / parks
+Mascara;29-009;Prehistoric deposit of Ternifine;prehistoric;Tighenif;;;;Prehistory
+Mascara;29-010;Site of Dardara tree;Commemorative: Tree beneath which the tribes pledged allegiance to the Emir Abdelkader on 27 November 1832;Ghriss;;;;Modern / contemporary
+Mascara;29-011;Headquarters of the Emir Abdelkader;military building/modern;Mascara;;;;Modern / contemporary
+Mascara;29-012;Tribunal of the Emir Abdelkader;judicial building/modern;Mascara;;;;Modern / contemporary
+Médéa;26-001;funerary items unearthed from the ancient necropolis;funerary/antiquity;Djouab;;;;Antiquity
+Médéa;26-002;Territories and monuments of Rapidum;;Djouab;;;;Unspecified
+Médéa;26-003;Site of Benia constituting the site of the ancient city of Yachir 4 km (2.5 mi) southwest of Tletat Ed Douair;capital/medieval;Tletat Ed Douair;;;;Medieval
+Médéa;26-004;Dar El Bey named Dar EL Emir Abdelkader;commemorative/modern;Médéa;;;;Modern / contemporary
+Médéa;26-005;Remains of house, enclosure, door in Rapidum;antiquity/ruins;Djouab;;;;Antiquity
+Mila;43-001;Ruins of Milev - National/1910;Ruins/antiquity;Mila;;;;Antiquity
+Mila;43-002;Baths of Pomperianus - National/L.1900;thermal baths;Oued Athmania;;;;Antiquity
+Mila;43-003;Old Mila - National/1999;site/antiquity;Mila;;;;Antiquity
+Mostaganem;27-001;Grand Mosque;Islamic;Mostaganem;;;;Islamic / religious
+M'Sila;28-001;Kalâa of the Beni Hammad;medieval (World Heritage Site);Mâadid;;;;Medieval
+M'Sila;28-002;Camps of El Djorf;prison/medieval;Ouled Derradj;;;;Medieval
+Naâma;45-001;Necropolis of Djorf Torba;funerary/antiquity;Aïn Séfra;;;;Antiquity
+Naâma;45-002;Traces of Sidi Cheikh's mare in Theniet Azzia Nature Park;nature park (footprints);Aïn Séfra;;;;Nature / parks
+Oran;31-001;Ruins of Portus Magnus;Ruins/Antiquity;Bethioua;"35°48′17″N 0°15′35″W ﻿ / ﻿ 35.804771°N 0.259809°W ﻿ / 35.804771; -0.259809";35,804771;-0,259809;Antiquity
+Oran;31-002;Punic caseity known as les Andalouses;ruins/antiquity;Boutlélis;;;;Antiquity
+Oran;31-003;Abri Alain;prehistoric;Oran;;;;Prehistory
+Oran;31-004;Grottos of El Cuartel;prehistoric;Oran;;;;Prehistory
+Oran;31-005;Mosque of the Bey Mohamed el-Kébir;18th century mosque;Oran;"35°42′19″N 0°38′12″W ﻿ / ﻿ 35.705367°N 0.636606°W ﻿ / 35.705367; -0.636606";35,705367;-0,636606;Islamic / religious
+Oran;31-006;Hassan Pasha Mosque;18th century Ottoman mosque;Oran;"35°42′19″N 0°39′00″W ﻿ / ﻿ 35.705179°N 0.650082°W ﻿ / 35.705179; -0.650082";35,705179;-0,650082;Islamic / religious
+Oran;31-007;Minaret du campement;Minaret of an 18th century mosque;Oran;"35°42′16″N 0°39′16″W ﻿ / ﻿ 35.704576°N 0.654553°W ﻿ / 35.704576; -0.654553";35,704576;-0,654553;Islamic / religious
+Oran;31-008;Minaret of the Mosquée du Pacha;polygonal minaret in Ottoman style;Oran;"35°42′17″N 0°39′00″W ﻿ / ﻿ 35.704783°N 0.650071°W ﻿ / 35.704783; -0.650071";35,704783;-0,650071;Modern / contemporary
+Oran;31-009;Caravansérail (Modern) (Oran);gate of a caravansérail built in 1849, remontée promenade ex-de Létang.;Oran;"35°42′29″N 0°38′43″W ﻿ / ﻿ 35.707937°N 0.645404°W ﻿ / 35.707937; -0.645404";35,707937;-0,645404;Fortifications and structures
+Oran;31-010;Palace of the Bey;Ottoman palace, late 18th century;Oran;"35°42′19″N 0°38′57″W ﻿ / ﻿ 35.705402°N 0.649298°W ﻿ / 35.705402; -0.649298";35,705402;-0,649298;Modern / contemporary
+Oran;31-011;Spanish gate of the castle;Spanish gate of the Casbah;Oran;"35°42′07″N 0°39′16″W ﻿ / ﻿ 35.701864°N 0.654561°W ﻿ / 35.701864; -0.654561";35,701864;-0,654561;Fortifications and structures
+Oran;31-012;Pavilion of the Favorite;Ottoman pavilion on the grounds of the palace of the bey;Oran;"35°42′18″N 0°38′58″W ﻿ / ﻿ 35.70501°N 0.649551°W ﻿ / 35.70501; -0.649551";35,70501;-0,649551;Modern / contemporary
+Oran;31-013;Mohamed El Houari Mosque;Small mosque with minaret and koubba built in 1799/1800, with a cenotaph to Sidi El Houari .;Oran;"35°42′11″N 0°39′15″W ﻿ / ﻿ 35.702954°N 0.654175°W ﻿ / 35.702954; -0.654175";35,702954;-0,654175;Islamic / religious
+Oran;31-014;military logistics gate;military construction/modern;Oran;"35°42′29″N 0°39′17″W ﻿ / ﻿ 35.707919°N 0.654631°W ﻿ / 35.707919; -0.654631";35,707919;-0,654631;Modern / contemporary
+Oran;31-015;Spanish escutcheon carved on the outside of the wall surrounding the new castle;Vestiges of a Spanish escutcheon from the reign of Philip V of Spain;Oran;"35°42′25″N 0°38′46″W ﻿ / ﻿ 35.706848°N 0.646048°W ﻿ / 35.706848; -0.646048";35,706848;-0,646048;Fortifications and structures
+Oran;31-016;Tambour de San José;Vigie fortifiée espagnole (16th century), overlooking the mouth of the Ras el Aïn ravine.;Oran;"35°42′05″N 0°39′12″W ﻿ / ﻿ 35.701281°N 0.65345°W ﻿ / 35.701281; -0.65345";35,701281;-0,65345;Fortifications and structures
+Oran;31-017;Fountain of Place Emerat;Spanish Fountain in the quartier de la Marine, 1789.;Oran;"35°42′24″N 0°39′20″W ﻿ / ﻿ 35.706778°N 0.655586°W ﻿ / 35.706778; -0.655586";35,706778;-0,655586;Fortifications and structures
+Oran;31-018;Porte de Santon;Gate of Oran, towards Mers el-Kébir , 1754.;Oran;"35°42′20″N 0°39′23″W ﻿ / ﻿ 35.705567°N 0.656455°W ﻿ / 35.705567; -0.656455";35,705567;-0,656455;Fortifications and structures
+Oran;31-019;Porte de Castel;Porte de Canastel, east entrance to old Oran;Oran;"35°42′17″N 0°39′09″W ﻿ / ﻿ 35.704774°N 0.652635°W ﻿ / 35.704774; -0.652635";35,704774;-0,652635;Other
+Oran;31-020;Entrance gate to the new château;access/modern;Oran;"35°42′21″N 0°38′59″W ﻿ / ﻿ 35.70589°N 0.649738°W ﻿ / 35.70589; -0.649738";35,70589;-0,649738;Modern / contemporary
+Oran;31-021;Posada Espagnole;House in the Moorish or Andalusian style, used as first a brothel then an inn (demolished?);Oran;"35°42′25″N 0°39′21″W ﻿ / ﻿ 35.707005°N 0.655811°W ﻿ / 35.707005; -0.655811";35,707005;-0,655811;Other
+Oran;31-022;Chapel of Santa Cruz;Votive chapel to the Virgin Mary, son the Aïdour (1850/1959);Oran;"35°42′35″N 0°39′48″W ﻿ / ﻿ 35.7098°N 0.66335°W ﻿ / 35.7098; -0.66335";35,7098;-0,66335;Other
+Oran;31-023;Inscription in the rue du vieux château;epigraph/modern;Oran;;;;Objects and artworks
+Oran;31-024;Watchtower in corner of wall surrounding the new château;watchtower in corner of southeast bastion of the new château;Oran;"35°42′19″N 0°38′51″W ﻿ / ﻿ 35.705166°N 0.64755°W ﻿ / 35.705166; -0.64755";35,705166;-0,64755;Other
+Oran;31-025;Objects of antiquity in the Musée Ahmed Zabana;collection;Oran;"35°41′45″N 0°38′43″W ﻿ / ﻿ 35.695844°N 0.645409°W ﻿ / 35.695844; -0.645409";35,695844;-0,645409;Objects and artworks
+Oran;31-026;Mosaic from a house in Bethioua in the Musée Ahmed Zabana;"Mosaic known as ""of the fighting"" from the ruins of Portus Magnus ( Bethioua ).";Oran;"35°41′45″N 0°38′43″W ﻿ / ﻿ 35.695844°N 0.645409°W ﻿ / 35.695844; -0.645409";35,695844;-0,645409;Objects and artworks
+Oran;31-027;Promenande Ibn Badis formerly létang Natural Park (Oran);"Tree-lined promenade at the foot of the north courtines of the ""Château Neuf"", 1836.";Oran;"35°42′25″N 0°38′54″W ﻿ / ﻿ 35.706918°N 0.648268°W ﻿ / 35.706918; -0.648268";35,706918;-0,648268;Nature / parks
+Oran;31-028;Site of the Murdjajo;Nature Park;Oran;;;;Nature / parks
+Oran;31-029;"Cemetery known as ""Des cholériques"" (of the choleric) in the Ras El Ain ravine";funerary/modern;Oran;;;;Islamic / religious
+Oran;31-030;Hôtel de la division.;Same monument as the palace of the Bey, used as residence and seat of the état-major of the general commanding Oran division from 1831 to 1962;Oran;;;;Other
+Oran;31-031;Mosaic from Bethioua EX/ ST LEU in the Musée Ahmed Zabana (Oran);"Mosaic titled ""départure of Bacchus for India"", from the ruins of Portus Magnus";Oran;"35°41′45″N 0°38′43″W ﻿ / ﻿ 35.695844°N 0.645409°W ﻿ / 35.695844; -0.645409";35,695844;-0,645409;Objects and artworks
+Oran;31-032;prehistoric collection in the Musée Ahmed Zabana (Oran);collection/prehistoric;Oran;"35°41′45″N 0°38′43″W ﻿ / ﻿ 35.695844°N 0.645409°W ﻿ / 35.695844; -0.645409";35,695844;-0,645409;Objects and artworks
+Ouargla;30-001;Ruins of Sedrata;capital/Islamic;Ouargla;;;;Islamic / religious
+Ouargla;30-002;Valley of the Oued Djerat;prehistoric;Ouargla;;;;Prehistory
+Ouargla;30-003;Ksar of Ouargla;living city;Ouargla;;;;Ksour and living cities
+El Oued;39-001;Zaouia Tidjania;Islamic;Guemar;;;;Islamic / religious
+Oum El Bouaghi;04-001;Dolmens and Cromlechs;funerary/prehistoric;Sigus;;;;Prehistory
+Relizane;48-001;Ruins of Kaoua;Ruins/Antiquity;Ammi Moussa;"35°55′08″N 1°12′01″E ﻿ / ﻿ 35.9190°N 1.2003°E ﻿ / 35.9190; 1.2003";35,919;1,2003;Antiquity
+Saïda;20-001;Grottos of Oued Saïda;prehistoric;Saïda;;;;Prehistory
+Saïda;20-002;Timzighine Site;prehistoric;Youb;;;;Prehistory
+Saïda;20-003;Prehistoric site of Ain Menaaé;prehistoric;Aïn El Hadjar;;;;Prehistory
+Sétif;19-001;Village of Tidget Guergour;nature park;Ghenzet;;;;Nature / parks
+Sétif;19-002;Gorges of Chabet Akra;nature park;Ghenzet;"36°30′33″N 5°16′11″E ﻿ / ﻿ 36.5092°N 5.269708°E ﻿ / 36.5092; 5.269708";36,5092;5,269708;Nature / parks
+Sétif;19-003;Territories and monuments of Cuicul;Site and monuments/Antiquity;Djémila ( WHS );"36°19′11″N 5°44′11″E ﻿ / ﻿ 36.319646348952986°N 5.7364994287490845°E ﻿ / 36.319646348952986; 5.7364994287490845";36,319646348952986;5,7364994287490845;Antiquity
+Sétif;19-004;Citadel of Sétif;fortification/antiquity;Sétif;;;;Antiquity
+Sétif;19-005;Archeology zone: quarter of the basilica, rampart, circus , quarter of the temple;site and monuments/antiquity;Sétif;;;;Antiquity
+Sétif;19-006;Ikdjen;archaeology site/medieval;Aïn El Kebira;;;;Medieval
+Sétif;19-007;Ain El Fouara Fountain;Artwork/Medieval;Sétif;"36°11′22″N 5°24′18″E ﻿ / ﻿ 36.189372°N 5.404909°E ﻿ / 36.189372; 5.404909";36,189372;5,404909;Medieval
+Sidi Bel Abbes;22-001;Bossuet internment camps;penitentiary/modern;Dhaya;;;;Modern / contemporary
+Skikda;21-001;Roman theatre and architectural fragments it contains ( Skikda );antiquity;Skikda;;;;Antiquity
+Skikda;21-002;Objects in the state museum;antiquity;Skikda;;;;Objects and artworks
+Skikda;21-003;Canvas representing entombment of Christ attributed to Anthony van Dyck;Artwork;Skikda;;;;Objects and artworks
+Skikda;21-004;great mosque;Islamic;Collo;;;;Islamic / religious
+Souk Ahras;41-001;Ruins of Byzantine palace;ruins/Antiquity;M'Daourouch;;;;Antiquity
+Souk Ahras;41-002;Roman mausoleum;funerary/antiquity;M'Daourouch;;;;Antiquity
+Souk Ahras;41-003;Territories and monuments of Thubusicum Numidarum;site/antiquity;Khemissa;;;;Antiquity
+Souk Ahras;41-004;Remains of citadels, Byzantine enclosure of Tiffech;Antiquity;Tiffech;;;;Antiquity
+Souk Ahras;41-005;Statues and fragments of antiquity from municipal garden;artworks/antiquity;Souk Ahras;;;;Objects and artworks
+Souk Ahras;41-006;Roman mausoleum in the douar of the Ouled Soukies ( Ksar El Ahmar );funerary/antiquity;Taoura ( Thagora );;;;Antiquity
+Tamanrasset;11-001;Abalessa and tomb ( Tin-Hinan );funerary monument/prehistoric;Tamanrasset , (Site of the Ahaggar );"23°17′00″N 5°32′00″E ﻿ / ﻿ 23.283333°N 5.533333°E ﻿ / 23.283333; 5.533333";23,283333;5,533333;Prehistory
+El Taref;36-001;El Kala church;religious/Modern;El Kala;"36°53′51″N 8°26′40″E ﻿ / ﻿ 36.8973896646639°N 8.444445580244064°E ﻿ / 36.8973896646639; 8.444445580244064";36,8973896646639;8,444445580244064;Islamic / religious
+El Taref;36-002;Ruins of the Bastion de France;Ruins/Modern;El Kala;"36°55′04″N 8°20′24″E ﻿ / ﻿ 36.917878048595924°N 8.33987295627594°E ﻿ / 36.917878048595924; 8.33987295627594";36,917878048595924;8,33987295627594;Antiquity
+Tébessa;12-001;Stations abris (shelter) of Bir Sedet;prehistoric;Chéria;;;;Prehistory
+Tébessa;12-002;Garet Retba;prehistoric;Chéria;;;;Prehistory
+Tébessa;12-003;Chabet Retba;prehistoric;Chéria;;;;Prehistory
+Tébessa;12-004;Chabet Siboun;prehistoric;Chéria;;;;Prehistory
+Tébessa;12-005;Damou Kermaia;prehistoric;Chéria;;;;Prehistory
+Tébessa;12-006;Fadje Relilai Mengart;prehistoric;Chéria;;;;Prehistory
+Tébessa;12-007;Foum Relilai Menguebba;prehistoric;Chéria;;;;Prehistory
+Tébessa;12-008;Merget Sem El-Garbi;prehistoric;Chéria;;;;Prehistory
+Tébessa;12-009;Oued Retem;prehistoric;Chéria;"34°53′48″N 7°47′15″E ﻿ / ﻿ 34.8967°N 7.7875°E ﻿ / 34.8967; 7.7875";34,8967;7,7875;Prehistory
+Tébessa;12-010;Relilai Tlidjen;prehistoric;Chéria;"35°02′27″N 7°41′20″E ﻿ / ﻿ 35.0409°N 7.6888°E ﻿ / 35.0409; 7.6888";35,0409;7,6888;Prehistory
+Tébessa;12-011;Ruins;Ruins/antiquity;Morsott;;;;Antiquity
+Tébessa;12-012;Gorges of Bou Akkous;Nature Park;Morsott;;;;Nature / parks
+Tébessa;12-013;Grottos of Bou Akkous;Nature Park;Morsott;;;;Nature / parks
+Tébessa;12-014;Village of Youkous;Nature Park;Hammamet;"35°24′58″N 7°57′52″E ﻿ / ﻿ 35.41603733440473°N 7.964369058609009°E ﻿ / 35.41603733440473; 7.964369058609009";35,41603733440473;7,964369058609009;Nature / parks
+Tébessa;12-015;Arch of Caracalla;Monument/antiquity;Tebessa;"35°24′10″N 8°07′08″E ﻿ / ﻿ 35.40271530916794°N 8.119002431631088°E ﻿ / 35.40271530916794; 8.119002431631088";35,40271530916794;8,119002431631088;Antiquity
+Tébessa;12-016;Amphitheatre, 4th century AD;Antiquity/venue;Tebessa;"35°24′04″N 8°07′26″E ﻿ / ﻿ 35.40116304288892°N 8.123804926872253°E ﻿ / 35.40116304288892; 8.123804926872253";35,40116304288892;8,123804926872253;Antiquity
+Tébessa;12-017;Byzantine era wall;Fortification/antiquity;Tebessa;"35°24′09″N 8°07′08″E ﻿ / ﻿ 35.40249668192292°N 8.118893802165985°E ﻿ / 35.40249668192292; 8.118893802165985";35,40249668192292;8,118893802165985;Antiquity
+Tébessa;12-018;ruins of the basilica of St Crispinus , 4th century AD;religious/antiquity;Tebessa;"35°24′33″N 8°07′37″E ﻿ / ﻿ 35.409081474515034°N 8.126811683177948°E ﻿ / 35.409081474515034; 8.126811683177948";35,409081474515034;8,126811683177948;Antiquity
+Tébessa;12-019;Quarter of the Zaouia;excavation site/antiquity;Tebessa;;;;Antiquity
+Tébessa;12-020;Thèveste;Site and monuments/antiquity;Tebessa;"35°25′04″N 8°08′02″E ﻿ / ﻿ 35.41780352881925°N 8.133750557899475°E ﻿ / 35.41780352881925; 8.133750557899475";35,41780352881925;8,133750557899475;Antiquity
+Tébessa;12-021;Roman temple of Khalia;religious/antiquity;Tebessa;"35°23′00″N 8°05′59″E ﻿ / ﻿ 35.383294525033°N 8.099748194217682°E ﻿ / 35.383294525033; 8.099748194217682";35,383294525033;8,099748194217682;Antiquity
+Tébessa;12-022;Tower of Djebel Mestiri;surveillance/antiquity;Tebessa;"35°25′04″N 7°59′30″E ﻿ / ﻿ 35.41770079332346°N 7.991753071546555°E ﻿ / 35.41770079332346; 7.991753071546555";35,41770079332346;7,991753071546555;Antiquity
+Tiaret;14-001;Djeddar;Thirteen funerary monuments of late antiquity;Medroussa -Louhou;"35°06′47″N 1°12′45″E ﻿ / ﻿ 35.113081°N 1.212401°E ﻿ / 35.113081; 1.212401";35,113081;1,212401;Antiquity
+Tiaret;14-002;Bled Touta Lakania and grottos related to the tradition of the historian Ibn Khaldun;nature park;Frenda;;;;Nature / parks
+Tiaret;14-003;Dolmens;funerary monument/prehistoric;Tiaret;;;;Prehistory
+Tiaret;14-004;Tahert - Tagdemt;medieval;Tagdemt;;;;Medieval
+Tindouf;37-001;Casbah of Belaâmach;living urban center;Tindouf;;;;Ksour and living cities
+Tipaza;42-001;Cistern under the barracks;waterwork/antiquity;Cherchell;;;;Antiquity
+Tipaza;42-002;Remains of the thermal baths, west and east;ruins/antiquity;Cherchell;;;;Antiquity
+Tipaza;42-003;Remains of the amphitheatre;Antiquity/venue;Cherchell;"36°36′19″N 2°11′26″E ﻿ / ﻿ 36.605378°N 2.1905°E ﻿ / 36.605378; 2.1905";36,605378;2,1905;Antiquity
+Tipaza;42-004;Pulpit built in the year 981 of the Hijrah in the mosque;religious/Islamic;Cherchell;;;;Islamic / religious
+Tipaza;42-005;Objects from Antiquity held in the Archaeological Museum of Cherchell;collection/antiquity;Cherchell;"36°36′30″N 2°11′29″E ﻿ / ﻿ 36.608303°N 2.19135°E ﻿ / 36.608303; 2.19135";36,608303;2,19135;Objects and artworks
+Tipaza;42-006;Aqueduct 5km from Cherchell;waterwork/antiquity;Cherchell;;;;Antiquity
+Tipaza;42-007;Caid Youcef, Roman ruins;ruins/antiquity;Cherchell;;;;Antiquity
+Tipaza;42-008;"Cape known as ""les Trois Ilôts', or ""the three islets""";ruins/antiquity;Cherchell;;;;Antiquity
+Tipaza;42-009;Aqueduct in Sidi Amar;waterwork/antiquity;Sidi Amar;;;;Antiquity
+Tipaza;42-010;Royal Mausoleum of Mauretania (Tomb of the Christian Woman);funerary/antiquity;Hadjout;"36°34′30″N 2°33′10″E ﻿ / ﻿ 36.574978°N 2.552847°E ﻿ / 36.574978; 2.552847";36,574978;2,552847;Antiquity
+Tipaza;42-011;Mosque in the Roman plaza;religious/Islamic;Cherchell;;;;Islamic / religious
+Tipaza;42-012;Roman ramparts and Punic cemetery;fortification, funerary/antiquity;Hadjout;;;;Antiquity
+Tipaza;42-013;Château d'eau;waterwork/Antiquity;Hadjout;;;;Antiquity
+Tipaza;42-014;Land between the route du Phare and the sea;nature park;Tipaza;;;;Nature / parks
+Tipaza;42-015;Public square;nature park;Tipaza;;;;Nature / parks
+Tipaza;42-016;Remains of the theatre;Antiquity/venue;Tipaza;"36°35′33″N 2°26′30″E ﻿ / ﻿ 36.592594°N 2.441711°E ﻿ / 36.592594; 2.441711";36,592594;2,441711;Antiquity
+Tipaza;42-017;Remains of a basilica and a cemetery;religious/funerary/Antiquity;Tipaza;"36°35′42″N 2°26′27″E ﻿ / ﻿ 36.594933°N 2.440783°E ﻿ / 36.594933; 2.440783";36,594933;2,440783;Antiquity
+Tipaza;42-018;Ruins of a courtroom;ruins/antiquity;Tipaza;;;;Antiquity
+Tipaza;42-019;Sarcophagus and fragments from Antiquity;funerary/Antiquity;Tipaza;;;;Objects and artworks
+Tipaza;42-020;Nador farm;ruins/antiquity;Tipaza;;;;Antiquity
+Tipaza;42-021;Shoreline of Tipaza;nature park;Tipaza;;;;Nature / parks
+Tipaza;42-022;Bérard waterfall;nature park;Tipaza;;;;Nature / parks
+Tipaza;42-023;Ain Ksiba;antiquity;Cherchell;;;;Antiquity
+Tipaza;42-024;"Kaddour property known as ""Boufarik'";Archeological reserve/Antiquity;Cherchell;;;;Antiquity
+Tipaza;42-025;Mosque of the hundred columns;;;;;;Islamic / religious
+Tipaza;42-026;El Ghobrini Cemetery;Islamic;Cherchell;;;;Islamic / religious
+Tipaza;42-027;Ruins of Roman theatre;Antiquity;;;;;Antiquity
+Tipaza;42-028;kaddour mosque known as boufarik;;Tipaza;;;;Islamic / religious
+Tipaza;42-029;Tipaza historic sites;;;;;;Historic (unspecified)
+Tissemsilt;38-001;National Parks of Ain N'Sour and Theniet el Had;Nature site;Théniet El Had;;;;Nature / parks
+Tissemsilt;38-002;Archaeological site of Ain Sfa;Stratified period;Tissemsilt;;;;Other
+Tissemsilt;38-003;Archaeological site of Ain Torkia;Stratified period;Khemisti;;;;Other
+Tlemcen;13-001;Port of Honaïne;medieval;Honaïne;"35°10′35″N 1°39′18″W ﻿ / ﻿ 35.176483°N 1.65503°W ﻿ / 35.176483; -1.65503";35,176483;-1,65503;Medieval
+Tlemcen;13-002;Rampart of the Casbah;Fortification/medieval;Nedroma ( WHS );;;;Medieval
+Tlemcen;13-003;Moorish baths;Thermal baths/medieval;Nedroma;;;;Antiquity
+Tlemcen;13-004;Mosque of the Gueddarines;Islamic;Nedroma;;;;Islamic / religious
+Tlemcen;13-005;Mosque of Sidi-Mendil;Islamic;Nedroma;;;;Islamic / religious
+Tlemcen;13-006;Grand Mosque;Islamic;Nedroma;"35°00′29″N 1°44′49″W ﻿ / ﻿ 35.0081°N 1.74691°W ﻿ / 35.0081; -1.74691";35,0081;-1,74691;Islamic / religious
+Tlemcen;13-007;Marabout of Sidi Brahim;Funerary/Islamic;Nedroma;;;;Islamic / religious
+Tlemcen;13-008;Mausoleum of Sidi-Bouali;Funerary/Islamic;Nedroma;;;;Islamic / religious
+Tlemcen;13-009;Karar Lake deposit;prehistoric;Remchi;;;;Prehistory
+Tlemcen;13-010;Mosque of Beni Snous;Islamic;Beni Snous;;;;Islamic / religious
+Tlemcen;13-011;Village of Tafessera;Nature Park;Azaïls;;;;Nature / parks
+Tlemcen;13-012;Village of Tleta;Nature Park;Azaïls;;;;Nature / parks
+Tlemcen;13-013;Village of Zahra;Nature Park;Azaïls;;;;Nature / parks
+Tlemcen;13-014;Mosque of Khemis;Islamic;(Remchi)?;;;;Islamic / religious
+Tlemcen;13-015;Mosque of Sidi Bou Ishaq Tayar;Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-016;Grand mosque and grounds: Minaret of the Mosque;Islamic;Tlemcen;"34°53′01″N 1°18′38″E ﻿ / ﻿ 34.8837°N 1.3105°E ﻿ / 34.8837; 1.3105";34,8837;1,3105;Islamic / religious
+Tlemcen;13-017;Sidi-Belhassen Rachidi;Funerary/Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-018;Minaret of the Sidi-Hacéne mosque;Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-019;Sidi Boumediène Mosque and grounds: Medersas;Islamic;Tlemcen;"34°53′08″N 1°19′05″W ﻿ / ﻿ 34.88556°N 1.31806°W ﻿ / 34.88556; -1.31806";34,88556;-1,31806;Islamic / religious
+Tlemcen;13-020;Mosque of Sidi Bellahsen;Islamic;Tlemcen;"34°52′59″N 1°18′41″E ﻿ / ﻿ 34.882921°N 1.3112971°E ﻿ / 34.882921; 1.3112971";34,882921;1,3112971;Islamic / religious
+Tlemcen;13-021;Mosque of Lala Erroyat;Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-022;Mosque of Sidi-Senoussi;Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-023;El Mechouar Mosque;Islamic;Tlemcen;"34°52′52″N 1°18′41″E ﻿ / ﻿ 34.8812347°N 1.311292°E ﻿ / 34.8812347; 1.311292";34,8812347;1,311292;Islamic / religious
+Tlemcen;13-024;Mosque Bab Zir and two Marabouts of the cemetery of El Obbad Es Soufli;Islamic/Funerary;Tlemcen;"34°53′11″N 1°18′24″E ﻿ / ﻿ 34.886389°N 1.306667°E ﻿ / 34.886389; 1.306667";34,886389;1,306667;Islamic / religious
+Tlemcen;13-025;Mosque of the Oulad El-Imam;Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-026;Ancient Mosque of Sidi-El Ghali;Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-027;Marabout of Sidi Brahim;Funerary/Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-028;Marabout of Sidi-El Wahab;Funerary/Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-029;Kobba said of the Khalifat cemetery of Sidi-Yakoub;Funerary/Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-030;Kobba of Sidi El Daoudi;Funerary/Islamic;Tlemcen;;;;Islamic / religious
+Tlemcen;13-031;Agadir (site);medieval;Tlemcen;;;;Medieval
+Tlemcen;13-032;Mansourah Mosque , minaret and dependencies;religious/medieval;Mansourah;"34°52′15″N 1°20′20″W ﻿ / ﻿ 34.87088°N 1.338936°W ﻿ / 34.87088; -1.338936";34,87088;-1,338936;Medieval
+Tlemcen;13-033;Mosque Sidi El Haloui and dependancies;religious/ medieval;Mansourah;;;;Medieval
+Tlemcen;13-034;Tombs said to be of the sultana in the cemetery of Sidi Yakoub;Funerary/medieval;Mansourah;;;;Medieval
+Tlemcen;13-035;Little palace of the sultans at El-Obbad in El Fouqui;Residence/ medieval;Mansourah;;;;Medieval
+Tlemcen;13-036;Store and historic monument agency;Historic collections/Medieval;Mansourah;;;;Medieval
+Tlemcen;13-037;Walls of Mansourah and ruins of the Macalla;Fortification/medieval;Mansourah;"34°52′15″N 1°20′21″W ﻿ / ﻿ 34.870733°N 1.339148°W ﻿ / 34.870733; -1.339148";34,870733;-1,339148;Medieval
+Tlemcen;13-038;Gate of Mansourah;;Mansourah;"34°52′15″N 1°20′20″W ﻿ / ﻿ 34.87088°N 1.338936°W ﻿ / 34.87088; -1.338936";34,87088;-1,338936;Fortifications and structures
+Tlemcen;13-039;fragments from the Arab period in the city hall museum;Medieval;Mansourah;;;;Objects and artworks
+Tlemcen;13-040;Columns from the mosque of Mansourah;Architectural elements/medieval;Mansourah;;;;Medieval
+Tlemcen;13-041;Tower and ruins of the gate of Sidi El Daoudi on the east face;surveillance/ruins/medieval;Mansourah;;;;Antiquity
+Tlemcen;13-042;Bab el Khemis gate;access/medieval;Tlemcen;;;;Medieval
+Tlemcen;13-043;Ruins of the Tlemcen ramparts;ruins;Mansourah;;;;Antiquity
+Tlemcen;13-044;Bordjs and other works on the south and west faces;Fortification/medieval;Mansourah;;;;Medieval
+Tlemcen;13-045;"Gate of Bab El Kermadine on the northwest face improperly called ""Bab El Toi""";access/Medieval;Tlemcen;;;;Medieval
+Tlemcen;13-046;Minaret of Agadir;religious/medieval;Tlemcen;"34°53′21″N 1°18′00″E ﻿ / ﻿ 34.889167°N 1.3°E ﻿ / 34.889167; 1.3";34,889167;1,3;Medieval
+Tlemcen;13-047;Kobba of Sidi Abdallah Ben Mansour and of Sidi Ben Ali at Ain El Hout;Funerary/medieval;Tlemcen;;;;Medieval
+Tlemcen;13-048;Ruins of Arab ramparts;ruins;Tlemcen;;;;Antiquity
+Tizi Ouzou;15-001;"Roman ruins known as ""El Habs El Ksour""";ruins/antiquity;Azzefoun;;;;Antiquity
+Tizi Ouzou;15-002;Roman mausoleum of Teksebt;funerary/antiquity;Iflissen;;;;Antiquity
+Tizi Ouzou;15-003;Ruined Roman temples and basilicas;ruins/religious/antiquity;Tigzirt ( Iomnium );;;;Antiquity
